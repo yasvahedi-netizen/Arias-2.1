@@ -1,0 +1,5 @@
+{
+  "name": "TaskVault",
+  "description": "A secure, text-only local task management application with priority tracking and persistent storage.",
+  "requestFramePermissions": []
+}
